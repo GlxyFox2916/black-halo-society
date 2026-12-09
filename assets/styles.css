@@ -2851,3 +2851,14 @@ h2 {
 @media(max-width:700px){.executive-hero{grid-template-columns:1fr;padding:65px 5vw 45px}.executive-hero h1{font-size:clamp(58px,15vw,94px)}.executive-visual{min-height:290px}.executive-manifesto,.executive-method{grid-template-columns:1fr;gap:25px}.executive-grid{grid-template-columns:1fr 1fr}.executive-grid article{min-height:220px;padding:18px}.executive-project-list a{grid-template-columns:1fr;gap:8px;padding:20px 4px}}
 @media(max-width:420px){.executive-grid{grid-template-columns:1fr}.executive-strip{gap:12px;font-size:7px}}
 @media(prefers-reduced-motion:reduce){.executive-page *,.executive-page *:before,.executive-page *:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+
+/* KEYBOARD ACCESSIBILITY */
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid #dce8f4;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
