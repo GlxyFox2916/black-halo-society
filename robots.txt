@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://glxyfox2916.github.io/black-halo-society/sitemap.xml
