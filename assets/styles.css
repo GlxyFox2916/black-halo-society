@@ -2572,3 +2572,139 @@ h2 {
     animation: none !important;
   }
 }
+
+
+/* =========================================
+   NEON BASTARDS — PROJECT PAGE
+   ========================================= */
+.neon-bastards-page {
+  --neon-red: #f04450;
+  --neon-red-dim: #9d303b;
+  --neon-steel: #b8c0cc;
+}
+.neon-hero {
+  min-height: 590px;
+  padding: 75px 7vw 45px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 35px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 80% 45%,rgba(161,35,49,.2),transparent 45%),#090a0e;
+  border-bottom: 1px solid #30252b;
+}
+.neon-hero-copy { position: relative; z-index: 2; }
+.neon-kicker { color: var(--neon-red); font: 10px var(--mono); letter-spacing: .2em; margin: 28px 0 12px; }
+.neon-hero h1 {
+  margin: 0 0 22px;
+  font-size: clamp(58px,8vw,105px);
+  line-height: .83;
+  letter-spacing: -.09em;
+  font-weight: 900;
+}
+.neon-hero h1 span { color: var(--neon-red); }
+.neon-lede { max-width: 510px; color: #aeb3bd; font-size: 14px; line-height: 1.95; }
+.neon-hero-meta { display: flex; flex-wrap: wrap; gap: 18px; margin: 27px 0; color: #9ba2ae; font: 8px var(--mono); letter-spacing: .14em; }
+.neon-status { color: #e0a2a8; font: 9px var(--mono); letter-spacing: .12em; }
+.neon-status i, .neon-build .neon-state:before {
+  display: inline-block; width: 7px; height: 7px; margin-right: 9px; border-radius: 50%;
+  background: var(--neon-red); box-shadow: 0 0 12px rgba(240,68,80,.7);
+}
+.neon-hero-art {
+  min-height: 410px; position: relative; display: grid; place-items: center; overflow: hidden;
+  border: 1px solid #38252c;
+  background: radial-gradient(ellipse at 50% 42%,#35202a 0%,#17121a 38%,#090a0e 75%);
+}
+.neon-grid-floor {
+  position: absolute; inset: 48% -20% -45%;
+  transform: perspective(230px) rotateX(58deg);
+  background-image: linear-gradient(rgba(240,68,80,.24) 1px,transparent 1px),linear-gradient(90deg,rgba(240,68,80,.2) 1px,transparent 1px);
+  background-size: 42px 34px;
+  mask-image: linear-gradient(to bottom,transparent,#000 30%,#000);
+}
+.neon-sun { position: absolute; width: 190px; height: 190px; border-radius: 50%; top: 65px; background: linear-gradient(145deg,#f26a70,#9c2635 70%); box-shadow: 0 0 90px rgba(240,68,80,.2); opacity: .8; }
+.neon-ring { position: absolute; width: 300px; height: 300px; border: 1px solid rgba(240,68,80,.65); border-radius: 50%; }
+.neon-ring-one { transform: rotateX(66deg) rotateZ(-20deg); }
+.neon-ring-two { width: 370px; height: 370px; border-color: rgba(185,194,208,.2); transform: rotateY(68deg) rotateZ(28deg); }
+.neon-monogram { position: relative; z-index: 2; margin-top: 45px; color: #f3edf0; font-size: clamp(72px,10vw,125px); font-weight: 900; letter-spacing: -.13em; text-shadow: 0 0 28px rgba(240,68,80,.45); }
+.neon-monogram span { color: var(--neon-red); font-size: .5em; vertical-align: top; letter-spacing: -.1em; }
+.neon-art-label, .neon-art-index { position: absolute; z-index: 2; color: #b4a0a7; font: 8px var(--mono); letter-spacing: .14em; }
+.neon-art-label { left: 18px; top: 17px; }
+.neon-art-index { right: 18px; bottom: 17px; }
+.neon-signal-strip { display: flex; justify-content: center; flex-wrap: wrap; gap: 22px; padding: 18px 5vw; border-bottom: 1px solid #30252b; color: #c1aeb4; font: 8px var(--mono); letter-spacing: .17em; }
+.neon-signal-strip b { color: var(--neon-red); font-weight: 400; }
+.neon-manifesto, .neon-world { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: end; }
+.neon-manifesto h2, .neon-world h2 {
+  margin: 18px 0 0; font-size: clamp(42px,5.5vw,70px); letter-spacing: -.075em;
+}
+.neon-manifesto h2 em, .neon-world h2 em { color: var(--neon-red); font-style: normal; }
+.neon-manifesto-copy { color: #aeb3bd; font-size: 13px; line-height: 2; }
+.neon-manifesto-copy p:last-child { margin-bottom: 0; }
+.neon-pillars { border-top: 1px solid var(--line); background: linear-gradient(180deg,#111015,#08090c); }
+.neon-section-note { max-width: 320px; color: #999ba5; font-size: 11px; line-height: 1.8; }
+.neon-pillar-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 13px; margin-top: 38px; }
+.neon-pillar-grid article {
+  min-height: 235px; padding: 23px; border: 1px solid #38272d;
+  background: linear-gradient(145deg,#1a151a,#0b0c10);
+}
+.neon-pillar-grid article > span { color: #b45c66; font: 8px var(--mono); letter-spacing: .13em; }
+.neon-pillar-symbol { margin: 27px 0 17px; color: var(--neon-red); font-size: 31px; }
+.neon-pillar-grid h3 { color: #e6e2e5; font-size: 14px; }
+.neon-pillar-grid p { margin: 0; color: #a3a0a8; font-size: 11px; line-height: 1.85; }
+.neon-world { align-items: center; border-top: 1px solid var(--line); }
+.neon-city-art {
+  min-height: 330px; position: relative; overflow: hidden; border: 1px solid #38272d;
+  background: linear-gradient(180deg,#15121a,#090a0e 75%);
+}
+.city-glow { position: absolute; width: 220px; height: 220px; top: 15px; left: 35%; border-radius: 50%; background: rgba(184,35,52,.18); filter: blur(35px); }
+.city-scan { position: absolute; inset: 0; opacity: .22; background: repeating-linear-gradient(0deg,transparent 0 17px,rgba(240,68,80,.18) 18px,transparent 19px); }
+.city-block { position: absolute; bottom: 0; width: 19%; background: linear-gradient(90deg,#171a20,#25202a); border-top: 2px solid #9e3442; }
+.city-block-a { left: 4%; height: 65%; }
+.city-block-b { left: 27%; height: 84%; width: 24%; }
+.city-block-c { right: 21%; height: 72%; width: 17%; }
+.city-block-d { right: 2%; height: 53%; width: 15%; }
+.neon-city-art > span { position: absolute; left: 17px; bottom: 15px; color: #d17a83; font: 8px var(--mono); letter-spacing: .13em; }
+.neon-world-copy > p:last-child { margin-top: 22px; color: #aeb3bd; font-size: 13px; line-height: 1.95; }
+.neon-build { border-top: 1px solid var(--line); background: radial-gradient(ellipse at 90% 15%,rgba(155,39,53,.12),transparent 45%),#0b0c10; }
+.neon-build-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 13px; margin-top: 35px; }
+.neon-build-grid article { min-height: 190px; padding: 24px; border: 1px solid #39282e; background: linear-gradient(145deg,#191519,#0b0c10); }
+.neon-build .neon-state { color: #d46b75; font: 8px var(--mono); letter-spacing: .13em; }
+.neon-build .neon-state:before { content: ""; width: 5px; height: 5px; margin-right: 8px; }
+.neon-build-grid h3 { margin: 18px 0 9px; color: #e4dfe2; font-size: 16px; }
+.neon-build-grid p { margin: 0; color: #a5a0a7; font-size: 11px; line-height: 1.85; }
+.neon-honesty { margin: 22px 0 0; padding: 18px 20px; border-left: 2px solid var(--neon-red-dim); background: #131116; color: #a49aa1; font-size: 11px; line-height: 1.8; }
+.neon-end {
+  padding: 100px 7vw; text-align: center; border-top: 1px solid #38272d;
+  background: radial-gradient(ellipse at 50% 0%,rgba(158,39,54,.2),transparent 60%),#0b0c0f;
+}
+.neon-end h2 { margin: 20px 0; color: #eee8eb; font-size: clamp(48px,7vw,84px); line-height: .94; letter-spacing: -.08em; }
+.neon-end h2 em { color: var(--neon-red); font-style: normal; }
+.neon-end > p:not(.eyebrow) { margin: 0 auto 22px; color: #aaa2a8; font-size: 13px; }
+.neon-bastards-page .project-page-link { color: #f18b93; border-color: #9d4650; }
+@media(max-width:900px) {
+  .neon-pillar-grid { grid-template-columns: repeat(2,1fr); }
+  .neon-manifesto, .neon-world { gap: 35px; }
+}
+@media(max-width:700px) {
+  .neon-hero { grid-template-columns: 1fr; padding: 65px 5vw 45px; }
+  .neon-hero h1 { font-size: clamp(58px,15vw,94px); }
+  .neon-hero-art { min-height: 300px; }
+  .neon-sun { width: 145px; height: 145px; }
+  .neon-ring-one { width: 245px; height: 245px; }
+  .neon-ring-two { width: 295px; height: 295px; }
+  .neon-manifesto, .neon-world { grid-template-columns: 1fr; gap: 25px; }
+  .neon-pillar-grid { grid-template-columns: 1fr 1fr; }
+  .neon-pillar-grid article { min-height: 215px; padding: 18px; }
+  .neon-build-grid { grid-template-columns: 1fr; }
+  .neon-end { padding: 75px 5vw; }
+}
+@media(max-width:420px) {
+  .neon-pillar-grid { grid-template-columns: 1fr; }
+  .neon-hero-meta { gap: 10px; font-size: 7px; }
+  .neon-signal-strip { gap: 11px; font-size: 7px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .neon-bastards-page *, .neon-bastards-page *:before, .neon-bastards-page *:after {
+    scroll-behavior: auto !important; transition: none !important; animation: none !important;
+  }
+}
