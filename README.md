@@ -1,52 +1,79 @@
-# Black Halo Society — Website v1.0
+# Black Halo Society — Official Website
 
-A responsive, multi-page static website for Black Halo Society.
+A responsive, multi-page static website for **Black Halo Society**, an independent, founder-led creative and development studio.
 
-## Included pages
+**Tagline:** Different Minds. One Vision.
 
+## Live website
+
+https://glxyfox2916.github.io/black-halo-society/
+
+## Website pages
+
+### Main pages
 - `index.html` — Home
 - `about.html` — Studio identity, mission and values
-- `productions.html` — BRAINROT CHAOS, SWORDBOUND and NEON BASTARDS
-- `departments.html` — Seven studio departments
-- `membership.html` — Open, flexible, project-based membership information
-- `team.html` — Honest founding-phase team page
-- `contact.html` — Contact channel placeholder
+- `productions.html` — Overview of current game projects
+- `departments.html` — Seven creative and operational disciplines
+- `membership.html` — Future project-based collaboration information
+- `team.html` — Founding-phase team information
+- `contact.html` — Contact information and current contact status
 
-## Run locally
+### Project pages
+- `brainrot-chaos.html` — BRAINROT CHAOS
+- `swordbound.html` — SWORDBOUND
+- `neon-bastards.html` — NEON BASTARDS
 
-Open `index.html` in a browser. No build tools or package installation are required.
+### Department pages
+- `executive-operations.html`
+- `game-development.html`
+- `art-visual-design.html`
+- `creative-development.html`
+- `audio-music.html`
+- `production-qa.html`
+- `marketing-community.html`
 
-## Publish with GitHub Pages (free)
+### Shared assets and site files
+- `assets/styles.css` — Shared responsive styling
+- `assets/site.js` — Navigation and interface behavior
+- `assets/eclipse-mark.svg` — Studio emblem
+- `assets/favicon.svg` — Browser icon
+- `robots.txt` — Search crawler instructions
+- `sitemap.xml` — Search-engine sitemap
+- `.nojekyll` — GitHub Pages configuration
 
-1. Sign in to GitHub and create a new **public** repository named `black-halo-society`.
-2. On the repository page, choose **Add file → Upload files**.
-3. Upload the contents of this folder (the HTML files, `assets` folder, and `.nojekyll` file). Do not upload only the ZIP.
-4. Commit the files to the `main` branch.
-5. Open **Settings → Pages** in the repository.
-6. Under **Build and deployment**, choose **Deploy from a branch**.
-7. Select branch `main` and folder `/ (root)`, then save.
-8. Wait for GitHub Pages to publish. The site address will normally be:
-   `https://YOUR-GITHUB-USERNAME.github.io/black-halo-society/`
+## Local preview
 
-If you name the repository `YOUR-GITHUB-USERNAME.github.io` instead, GitHub Pages uses that as your account's main site address.
+Open `index.html` in a browser. The site is static and does not require a build system or package installation.
 
-## Updating the website
+## Publishing with GitHub Pages
 
-Edit the relevant HTML or CSS file, then upload/commit the changed file to the same repository. GitHub Pages republishes automatically.
+The site is published from the `main` branch and repository root:
 
-## Important launch notes
+1. Open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Select branch `main` and folder `/(root)`.
+4. Save and wait for the Pages deployment to complete.
 
-- The website is static. It does not need your computer to remain on.
-- No application form is active because no official application inbox or review process has been configured yet.
-- No email address, social links, employee names, released-game claims or legal company registration claims have been invented.
-- The three project descriptions are intentionally presented as projects in development or concept stage.
-- The site currently loads Manrope and DM Mono from Google Fonts. If you want no third-party font requests, remove the `@import` line at the top of `assets/styles.css`; the system fallback fonts will be used.
-- A custom domain is optional and usually costs extra.
-- Before inviting contributors, agree on project scope, credit, IP ownership/licensing and compensation in writing.
+GitHub Pages republishes after committed changes.
 
-## Suggested next improvements
+## Current studio status
 
-1. Add approved game screenshots and official project links.
-2. Add official contact and social channels once created.
-3. Add an application form only after deciding where submissions will go and who will review them.
-4. Add real team profiles only after contributors have joined and consented to being listed.
+- Black Halo Society is founder-led and in its founding phase.
+- The seven departments describe planned studio disciplines; they are not claims of staffed departments.
+- The three game projects are works in development or concept stage, not publicly released titles.
+- Membership applications are not currently open. No active application form or review process is configured.
+- No official contact inbox, social channels, employee roster, partnership claims, awards or company-registration claims are published unless verified and approved.
+- The website is informational. It does not currently process applications, payments or user accounts.
+
+## Responsible future updates
+
+Before publishing contributor profiles or opening applications, establish the relevant consent, review process and contact channel. Before inviting contributors to work on a project, agree in writing on scope, attribution, intellectual-property ownership or licensing, and compensation.
+
+## Future improvements
+
+- Add approved project screenshots and playable demonstrations where available.
+- Publish official contact and social links once they are established.
+- Open collaboration applications only after a working submission and review process exists.
+- Add real team profiles only after contributors have joined and consented to being listed.
+- Keep project status labels accurate as development progresses.
