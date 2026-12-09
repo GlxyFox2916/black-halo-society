@@ -2230,3 +2230,345 @@ h2 {
     animation: none !important;
   }
 }
+
+
+/* SWORDBOUND DEDICATED PROJECT PAGE */
+.swordbound-page {
+  --sword-gold: #c7ad78;
+  --sword-muted-gold: #8f7955;
+}
+.sword-hero {
+  min-height: 620px;
+  padding: 85px 7vw 65px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 25px;
+  overflow: hidden;
+  position: relative;
+  background:
+    radial-gradient(ellipse at 78% 48%,rgba(160,126,68,.18),transparent 38%),
+    radial-gradient(ellipse at 15% 90%,rgba(111,42,43,.10),transparent 38%),
+    #090a0d;
+  border-bottom: 1px solid var(--line);
+}
+.sword-hero-copy { position: relative; z-index: 2; }
+.sword-kicker {
+  margin: 30px 0 8px;
+  color: var(--sword-gold);
+  font: 9px var(--mono);
+  letter-spacing: .18em;
+}
+.sword-hero h1 {
+  margin: 10px 0 22px;
+  font-size: clamp(58px,8vw,104px);
+  line-height: .9;
+  letter-spacing: -.09em;
+  font-weight: 900;
+}
+.sword-hero h1 span { display: block; color: var(--sword-gold); }
+.sword-lede {
+  max-width: 500px;
+  color: #b6b2aa;
+  font-size: 15px;
+  line-height: 1.9;
+}
+.sword-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 27px;
+  color: #a99c83;
+  font: 8px var(--mono);
+  letter-spacing: .12em;
+}
+.sword-status {
+  margin: 27px 0 0;
+  color: #92908a;
+  font: 9px var(--mono);
+  letter-spacing: .12em;
+}
+.sword-status i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--sword-gold);
+  box-shadow: 0 0 10px rgba(199,173,120,.45);
+}
+.sword-hero-art {
+  min-height: 430px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.sword-sigil {
+  width: 220px;
+  height: 300px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(199,173,120,.48);
+  color: #e0cfaa;
+  font-size: 100px;
+  background: linear-gradient(145deg,rgba(65,54,37,.65),rgba(10,11,14,.8));
+  clip-path: polygon(50% 0,94% 23%,84% 82%,50% 100%,16% 82%,6% 23%);
+  filter: drop-shadow(0 0 35px rgba(177,139,74,.16));
+  z-index: 1;
+}
+.sword-sigil span { text-shadow: 0 0 30px rgba(199,173,120,.45); }
+.sword-orbit {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border: 1px solid rgba(199,173,120,.2);
+  border-radius: 50%;
+}
+.sword-orbit-a { transform: rotate(35deg) scaleX(.65); }
+.sword-orbit-b { transform: rotate(-35deg) scaleX(.65); }
+.sword-art-caption {
+  position: absolute;
+  bottom: 7%;
+  right: 0;
+  color: #85775e;
+  font: 8px var(--mono);
+  letter-spacing: .13em;
+}
+.sword-manifesto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: end;
+}
+.sword-manifesto h2,
+.sword-world h2 {
+  margin: 18px 0 0;
+  font-size: clamp(40px,5.5vw,68px);
+  letter-spacing: -.07em;
+}
+.sword-manifesto h2 em,
+.sword-world h2 em {
+  color: var(--sword-gold);
+  font-style: normal;
+}
+.sword-manifesto-copy {
+  color: #aeb1b8;
+  font-size: 13px;
+  line-height: 2;
+}
+.sword-manifesto-copy p:last-child { margin-bottom: 0; }
+.sword-pillars {
+  border-top: 1px solid var(--line);
+  background: linear-gradient(180deg,#11110f,#08090c);
+}
+.sword-section-note {
+  max-width: 310px;
+  color: #99948a;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.sword-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 13px;
+  margin-top: 38px;
+}
+.sword-pillar-grid article {
+  min-height: 245px;
+  padding: 23px;
+  border: 1px solid #3a3429;
+  background: linear-gradient(145deg,#1b1915,#0d0e11);
+}
+.sword-pillar-grid article > span {
+  color: #8d8067;
+  font: 8px var(--mono);
+  letter-spacing: .13em;
+}
+.sword-pillar-icon {
+  margin: 27px 0 17px;
+  color: var(--sword-gold);
+  font-size: 31px;
+}
+.sword-pillar-grid h3 {
+  color: #e5dfd2;
+  font-size: 14px;
+}
+.sword-pillar-grid p {
+  margin: 0;
+  color: #a39d91;
+  font-size: 11px;
+  line-height: 1.85;
+}
+.sword-world {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+}
+.sword-world-art {
+  min-height: 330px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #373126;
+  background: radial-gradient(ellipse at 50% 42%,#4a4030,#151516 58%,#0a0b0e);
+}
+.sword-moon {
+  position: absolute;
+  width: 115px;
+  height: 115px;
+  top: 43px;
+  right: 18%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%,#e0d1aa,#95815c 70%);
+  box-shadow: 0 0 65px rgba(199,173,120,.22);
+}
+.sword-mountain {
+  position: absolute;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: 190px solid transparent;
+  border-right: 190px solid transparent;
+  border-bottom: 230px solid #17191a;
+}
+.mountain-back { left: -55px; border-bottom-color: #292721; }
+.mountain-front { right: -65px; border-left-width: 220px; border-right-width: 220px; border-bottom-width: 185px; border-bottom-color: #111316; }
+.sword-world-art > span {
+  position: absolute;
+  left: 18px;
+  bottom: 16px;
+  color: #b7a47f;
+  font: 8px var(--mono);
+  letter-spacing: .13em;
+}
+.sword-world-copy > p:last-child {
+  margin-top: 22px;
+  color: #aeb1b8;
+  font-size: 13px;
+  line-height: 1.95;
+}
+.sword-arsenal {
+  border-top: 1px solid var(--line);
+  background: radial-gradient(ellipse at 85% 50%,rgba(111,42,43,.13),transparent 45%),#0c0d10;
+}
+.sword-arsenal h2 {
+  margin: 18px 0;
+  font-size: clamp(42px,6vw,72px);
+  letter-spacing: -.075em;
+}
+.sword-arsenal h2 span { color: var(--sword-gold); }
+.sword-arsenal-lede {
+  max-width: 620px;
+  color: #aeb1b8;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.arsenal-line {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  margin-top: 48px;
+  border-top: 1px solid #4a4132;
+  border-bottom: 1px solid #29251f;
+}
+.arsenal-line span {
+  padding: 22px 15px;
+  color: #c4b18a;
+  font: 9px var(--mono);
+  letter-spacing: .16em;
+  text-align: center;
+  border-right: 1px solid #29251f;
+}
+.arsenal-line span:last-child { border-right: 0; }
+.sword-development { border-top: 1px solid var(--line); }
+.sword-development-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 13px;
+  margin-top: 35px;
+}
+.sword-development-grid article {
+  min-height: 190px;
+  padding: 24px;
+  border: 1px solid #393329;
+  background: linear-gradient(145deg,#171613,#0b0c0f);
+}
+.sword-state {
+  color: var(--sword-gold);
+  font: 8px var(--mono);
+  letter-spacing: .13em;
+}
+.sword-development-grid h3 {
+  margin: 18px 0 9px;
+  color: #e1ddd4;
+  font-size: 16px;
+}
+.sword-development-grid p {
+  margin: 0;
+  color: #a19d95;
+  font-size: 11px;
+  line-height: 1.85;
+}
+.sword-honesty {
+  margin: 22px 0 0;
+  padding: 18px 20px;
+  border-left: 2px solid var(--sword-muted-gold);
+  background: #121211;
+  color: #969187;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.sword-end {
+  padding: 100px 7vw;
+  text-align: center;
+  border-top: 1px solid #3a3429;
+  background: radial-gradient(ellipse at 50% 0%,rgba(145,111,59,.18),transparent 60%),#0b0c0e;
+}
+.sword-end h2 {
+  margin: 20px 0;
+  color: #eee9df;
+  font-size: clamp(48px,7vw,84px);
+  line-height: .94;
+  letter-spacing: -.08em;
+}
+.sword-end h2 em { color: var(--sword-gold); font-style: normal; }
+.sword-end > p:not(.eyebrow) {
+  margin: 0 auto 22px;
+  color: #aaa397;
+  font-size: 13px;
+}
+.swordbound-page .project-page-link {
+  color: #d5c39d;
+  border-color: #8f7955;
+}
+@media(max-width:900px) {
+  .sword-pillar-grid { grid-template-columns: repeat(2,1fr); }
+  .sword-manifesto, .sword-world { gap: 35px; }
+}
+@media(max-width:700px) {
+  .sword-hero {
+    grid-template-columns: 1fr;
+    padding: 70px 5vw 50px;
+  }
+  .sword-hero h1 { font-size: clamp(58px,15vw,90px); }
+  .sword-hero-art { min-height: 300px; }
+  .sword-sigil { width: 175px; height: 245px; font-size: 78px; }
+  .sword-orbit { width: 270px; height: 270px; }
+  .sword-manifesto, .sword-world { grid-template-columns: 1fr; gap: 25px; }
+  .sword-pillar-grid { grid-template-columns: 1fr 1fr; }
+  .sword-pillar-grid article { min-height: 220px; padding: 18px; }
+  .sword-development-grid { grid-template-columns: 1fr; }
+  .sword-end { padding: 75px 5vw; }
+}
+@media(max-width:420px) {
+  .sword-pillar-grid { grid-template-columns: 1fr; }
+  .sword-hero-meta { gap: 10px; font-size: 7px; }
+  .arsenal-line span { padding: 17px 5px; font-size: 7px; letter-spacing: .08em; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .swordbound-page *, .swordbound-page *:before, .swordbound-page *:after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
