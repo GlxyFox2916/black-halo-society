@@ -17,7 +17,7 @@ https://glxyfox2916.github.io/black-halo-society/
 - `departments.html` — Seven creative and operational disciplines
 - `membership.html` — Future project-based collaboration information
 - `team.html` — Founding-phase team information
-- `contact.html` — Contact information and current contact status
+- `contact.html` — Official social channels and contact status
 
 ### Project pages
 - `brainrot-chaos.html` — BRAINROT CHAOS
@@ -37,6 +37,7 @@ https://glxyfox2916.github.io/black-halo-society/
 - `assets/styles.css` — Shared responsive styling
 - `assets/site.js` — Navigation and interface behavior
 - `assets/eclipse-mark.svg` — Studio emblem
+- `assets/social-card.jpg` — Social sharing image (1200 × 630)
 - `assets/favicon.svg` — Browser icon
 - `robots.txt` — Search crawler instructions
 - `sitemap.xml` — Search-engine sitemap
@@ -63,7 +64,7 @@ GitHub Pages republishes after committed changes.
 - The seven departments describe planned studio disciplines; they are not claims of staffed departments.
 - The three game projects are works in development or concept stage, not publicly released titles.
 - Membership applications are not currently open. No active application form or review process is configured.
-- No official contact inbox, social channels, employee roster, partnership claims, awards or company-registration claims are published unless verified and approved.
+- Official social channels (Instagram, Facebook, YouTube, TikTok, X and Discord) are linked in the footer, on `contact.html` and on the homepage. No official contact inbox, employee roster, partnership claims, awards or company-registration claims are published unless verified and approved.
 - The website is informational. It does not currently process applications, payments or user accounts.
 
 ## Responsible future updates
@@ -73,7 +74,7 @@ Before publishing contributor profiles or opening applications, establish the re
 ## Future improvements
 
 - Add approved project screenshots and playable demonstrations where available.
-- Publish official contact and social links once they are established.
+- Publish an official contact email once one is established.
 - Open collaboration applications only after a working submission and review process exists.
 - Add real team profiles only after contributors have joined and consented to being listed.
 - Keep project status labels accurate as development progresses.
