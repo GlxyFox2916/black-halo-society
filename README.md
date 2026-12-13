@@ -41,7 +41,7 @@ https://glxyfox2916.github.io/black-halo-society/
 - `assets/favicon.svg` — Browser icon
 - `robots.txt` — Search crawler instructions
 - `sitemap.xml` — Search-engine sitemap
-- `.nojekyll` — GitHub Pages configuration
+- `assets/social-card.png` — Original social sharing image (1672 × 941); no longer referenced by the pages, retained for now
 
 ## Local preview
 
@@ -57,6 +57,8 @@ The site is published from the `main` branch and repository root:
 4. Save and wait for the Pages deployment to complete.
 
 GitHub Pages republishes after committed changes.
+
+**Jekyll note:** this repository does not currently contain a `.nojekyll` file or a Jekyll `_config.yml`, so GitHub Pages applies its default Jekyll build. That default build can also publish Markdown files in the repository root (for example `brand-guidelines.md` and `production-identities.md`) as web pages. No change has been made to this behaviour; adding `.nojekyll` or a `_config.yml` exclusion would alter it and is awaiting a decision.
 
 ## Current studio status
 
