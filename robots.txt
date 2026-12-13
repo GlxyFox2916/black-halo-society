@@ -1,3 +1,10 @@
+# Black Halo Society — robots.txt
+# NOTE: This site is a GitHub Pages *project* site (…github.io/black-halo-society/).
+# Search engines only read robots.txt from the root of a host
+# (https://glxyfox2916.github.io/robots.txt), not from a sub-folder, so this file
+# is not read by crawlers while the site stays on this URL. It is kept as
+# documentation and becomes effective if the site moves to a custom domain.
+# Submit sitemap.xml in Google Search Console to make sure Google can find it.
 User-agent: *
 Allow: /
 
