@@ -65,7 +65,7 @@ GitHub Pages republishes after committed changes.
 - Black Halo Society is founder-led and in its founding phase.
 - The seven departments describe planned studio disciplines; they are not claims of staffed departments.
 - The three game projects are works in development or concept stage, not publicly released titles.
-- Membership applications are not currently open. No active application form or review process is configured.
+- Membership applications are not currently being collected. No active application form or review process is configured.
 - Official social channels (Instagram, Facebook, YouTube, TikTok, X and Discord) are linked in the footer, on `contact.html` and on the homepage. No official contact inbox, employee roster, partnership claims, awards or company-registration claims are published unless verified and approved.
 - The website is informational. It does not currently process applications, payments or user accounts.
 
